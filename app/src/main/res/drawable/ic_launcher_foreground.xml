@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 键帽投影 -->
+    <path
+        android:pathData="M38,31 L70,31 A10,10 0 0 1 80,41 L80,73 A10,10 0 0 1 70,83 L38,83 A10,10 0 0 1 28,73 L28,41 A10,10 0 0 1 38,31 Z"
+        android:fillColor="#331E3A8A" />
+    <!-- 白色键帽 -->
+    <path
+        android:pathData="M38,28 L70,28 A10,10 0 0 1 80,38 L80,70 A10,10 0 0 1 70,80 L38,80 A10,10 0 0 1 28,70 L28,38 A10,10 0 0 1 38,28 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- 五：横 -->
+    <path
+        android:pathData="M38,40 L70,40"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round" />
+    <!-- 五：竖（微斜） -->
+    <path
+        android:pathData="M55,40 L50,70"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round" />
+    <!-- 五：横折 -->
+    <path
+        android:pathData="M52,54 L66,54 L66,70"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 五：底横 -->
+    <path
+        android:pathData="M36,70 L72,70"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round" />
+</vector>

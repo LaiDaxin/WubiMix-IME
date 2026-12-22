@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WubiMix" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#2F6BFF</item>
+        <item name="android:colorPrimary">#1E3A8A</item>
+        <item name="android:colorPrimaryDark">#172554</item>
+        <item name="android:statusBarColor">#172554</item>
+        <item name="android:windowBackground">#F2F4F8</item>
+    </style>
+</resources>

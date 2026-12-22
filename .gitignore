@@ -1,0 +1,15 @@
+# 构建产物与缓存
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+__pycache__/
+*.pyc
+
+# WorkBuddy 内部工作数据
+.workbuddy/
+
+# 历史版本产物（仓库只保留 v1.2.5，用 git add -f 显式加入）
+*.apk
+键盘布局预览-*.png

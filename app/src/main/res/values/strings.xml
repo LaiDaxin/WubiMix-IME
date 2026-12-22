@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">五笔混输</string>
+    <string name="ime_name">五笔混输输入法</string>
+    <string name="subtype_zh">中文 · 五笔混输</string>
+    <string name="subtype_en">English</string>
+    <string name="settings_title">五笔混输 · 设置</string>
+    <string name="skin_section">键盘皮肤</string>
+    <string name="skin_frost">霜白</string>
+    <string name="skin_night">玄夜</string>
+    <string name="skin_isle">青屿</string>
+    <string name="input_section">输入方案</string>
+    <string name="mix_title">五笔拼音混输</string>
+    <string name="mix_summary">五笔候选优先，拼音候选随后（关闭后仅五笔）</string>
+    <string name="auto4_title">四码唯一自动上屏</string>
+    <string name="auto4_summary">四码且五笔候选唯一时直接上屏，无需空格</string>
+    <string name="height_section">键盘高度</string>
+    <string name="height_value">当前高度：%1$d%%</string>
+    <string name="height_summary">默认 100%%（与截图同款）；70%%–150%% 只调节按键间距与上下留白，按键大小保持不变，返回输入时生效</string>
+    <string name="gesture_tip">第一行字母长按/上划输入数字 1–0；第二、三行字母长按/上划输入符号。中文编码时长按第一行字母可选词。</string>
+    <string name="enable_ime">去系统设置启用输入法</string>
+    <string name="about_title">关于</string>
+    <string name="about_text">五笔86（含简码）为主、拼音混输的 26 键输入法，四行紧凑布局：数字与符号通过长按/上划字母键输入，键盘高度可调。\n词库来源：Rime 开源词库（wubi86 / luna_pinyin / essay），遵循其开源许可。</string>
+</resources>

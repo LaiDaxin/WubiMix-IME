@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.ldx.wubimix.SettingsActivity"
+    android:icon="@drawable/ic_ime"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:label="@string/subtype_zh"
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeExtraValue="zh_CN,wubi_mix"
+        android:isAuxiliary="false" />
+    <subtype
+        android:label="@string/subtype_en"
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeExtraValue="en_US"
+        android:isAuxiliary="false" />
+</input-method>
